@@ -3,11 +3,11 @@ Java tool for experimenting with Steganography
 
 To run you will require Java Runtime Environment that can be downloaded from the Oracle website. Once installed navigate to the Bitmap Morph directory and type:
 
-Java -jar Bitmap_Morph.jar
+- Java -jar Bitmap_Morph.jar
 
 or you can run the run.bat file included in this repo. To get a list of commands type:
 
-Java -jar Bitmap_Morph.jar help
+- Java -jar Bitmap_Morph.jar help
 
 You can use the inbuilt CLI or commands to run Bitmap Morph allowing you to use scripts.
 
